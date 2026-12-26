@@ -69,3 +69,6 @@ I am interested in Forward-Deployed Engineering (FDE), Full-Stack Engineering, B
 Public repositories and live links showcase selected work; private customer code, credentials and production data are not part of this portfolio.
 
 **Connect:** [LinkedIn](https://www.linkedin.com/in/adarsh-bs/) · [Personal portfolio](https://adarsh.digitalproductsolutions.in/) · [DPS](https://www.digitalproductsolutions.in/)
+
+
+**[Read the engineering case studies →](./PROJECTS.md)** — product problems, technical stacks, implementation decisions and release practices.
